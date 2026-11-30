@@ -1,0 +1,5 @@
+model_name: openai/clip-vit-base-patch32
+batch_size: 32
+unknown_threshold: 0.75
+library_dir: library
+results_dir: results
